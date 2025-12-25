@@ -1,0 +1,15 @@
+#include <vector>
+using namespace std;
+
+class Solution {	
+public:
+    bool isSorted(vector<int>& nums) {
+        int n = nums.size();
+        for (int i = 1; i < n; i++) {
+            if (nums[i] < nums[i - 1]) {
+                return false;
+            }
+        }
+        return true;
+    }
+};
